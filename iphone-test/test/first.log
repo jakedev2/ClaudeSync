@@ -1,0 +1,33 @@
+ok   the page is there, 402 x 874 on a screen of 402 x 874, clear of the notch: 92px
+ok   the bar is the system's glass
+ok   its own fonts
+SHOT 1-connect
+ok   connected with the code
+SHOT 2-chats
+SHOT 2-glass
+ok   a newer version is announced
+ok   and how to get it
+SHOT 2-update
+ok   the message can be put away
+ok   the limits
+SHOT 3-limits
+ok   a chat opens
+SHOT 4-chat
+ok   another one too
+ok   a message gets its answer
+SHOT 5-answer
+ok   the models
+SHOT 6-models
+bar at CGRect { origin: CGPoint { x: 0.0, y: 791.0 }, size: CGSize { width: 402.0, height: 83.0 } }, a tap at 201,817 hits it: true
+ok   the bar takes the tap
+ok   the board
+SHOT 7-board
+bar at CGRect { origin: CGPoint { x: 0.0, y: 791.0 }, size: CGSize { width: 402.0, height: 83.0 } }, a tap at 302,817 hits it: true
+ok   the bar takes the tap
+ok   past chats
+SHOT 8-past
+bar at CGRect { origin: CGPoint { x: 0.0, y: 791.0 }, size: CGSize { width: 402.0, height: 83.0 } }, a tap at 100,817 hits it: true
+ok   the bar takes the tap
+ok   back to the chats
+DONE first
+app.claudesync.phone: 27082

@@ -1,0 +1,17 @@
+ready
+paired iPhone
+online iPhone
+{"acct":"a1","re":1,"t":"usage"}
+{"chat":"p1","sub":"","t":"look"}
+{"n":1,"t":"got"}
+{"chat":null,"t":"look"}
+{"chat":"p2","sub":"","t":"look"}
+{"chat":"p2","pics":[],"re":2,"t":"say","text":"Hello from the iPhone","wait":false}
+{"n":1,"t":"got"}
+{"n":2,"t":"got"}
+{"chat":null,"t":"look"}
+{"re":3,"t":"past"}
+offline
+online iPhone
+online iPhone
+online iPhone

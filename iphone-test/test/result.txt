@@ -1,0 +1,27 @@
+ok   installed
+ok   the page is there, 402 x 874 on a screen of 402 x 874, clear of the notch: 92px
+ok   the bar is the system's glass
+ok   its own fonts
+ok   connected with the code
+ok   a newer version is announced
+ok   and how to get it
+ok   the message can be put away
+ok   the limits
+ok   a chat opens
+ok   another one too
+ok   a message gets its answer
+ok   the models
+ok   the bar takes the tap
+ok   the board
+ok   the bar takes the tap
+ok   past chats
+ok   the bar takes the tap
+ok   back to the chats
+ok   sleeps in the background
+ok   comes back
+ok   remembers its computer and connects
+ok   the message stays away
+ok   the bar is the system's glass
+ok   remembers its computer and connects
+ok   the message stays away
+ok   the bar is drawn by the page
